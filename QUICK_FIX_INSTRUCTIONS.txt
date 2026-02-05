@@ -1,0 +1,51 @@
+================================================================================
+QUICK FIX FOR "Table 'auc.user' doesn't exist" ERROR
+================================================================================
+
+STEP 1: Open your web browser
+
+STEP 2: Go to this URL:
+   http://localhost/MLB_03.02_07/fix_user_table.php
+
+STEP 3: The page will automatically:
+   - Create the 'auc' database if it doesn't exist
+   - Create the 'User' table with all required fields
+   - Update the table structure if needed
+
+STEP 4: After you see "Fix Complete!" message, go back to:
+   http://localhost/MLB_03.02_07/register/god/register.php
+
+The registration page should now work!
+
+================================================================================
+ALTERNATIVE METHODS (if the above doesn't work)
+================================================================================
+
+METHOD 1: Using phpMyAdmin
+   1. Open: http://localhost/phpmyadmin
+   2. Click "New" in left sidebar
+   3. Create database named: auc
+   4. Select the 'auc' database
+   5. Click "Import" tab
+   6. Choose file: sql/database.sql
+   7. Click "Go"
+
+METHOD 2: Full Database Setup
+   1. Open: http://localhost/MLB_03.02_07/setup_database.php
+   2. Wait for setup to complete
+   3. Try registration page again
+
+================================================================================
+WHAT I FIXED
+================================================================================
+
+✓ Updated connection.php to auto-create database
+✓ Added helpful error page in register.php
+✓ Created fix_user_table.php script
+✓ Updated database.sql to support 'buyer' and 'seller' types
+
+================================================================================
+
+
+
+

@@ -1,0 +1,3 @@
+BidBid - Online Auction Platform. A complete web-based auction system built with PHP and MySQL where users can buy/sell products through competitive bidding. Features include product listings, live auctions, payment processing, complaint management, and admin dashboard.
+
+

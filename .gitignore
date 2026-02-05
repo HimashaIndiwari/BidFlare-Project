@@ -1,0 +1,44 @@
+# PHP
+*.log
+*.cache
+*.tmp
+*.temp
+
+# Configuration files with sensitive data
+include/connection.php
+config.php
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uploads (optional - remove if you want to track uploads)
+uploads/*
+!uploads/.gitkeep
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (if any)
+node_modules/
+
+# Database
+*.sql.bak
+*.db
+*.sqlite
+
+# Temporary files
+*.bak
+*.backup
+
